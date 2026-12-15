@@ -3,7 +3,7 @@
   "name": "ar.com.exactamente/mcp",
   "title": "Exactamente",
   "description": "Parciales, finales y resúmenes de universidades argentinas. Read-only, sin autenticación.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "websiteUrl": "https://www.exactamente.com.ar",
   "repository": {
     "url": "https://github.com/exactamente-ar/exactamente-mcp",
