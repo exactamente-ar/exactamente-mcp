@@ -1,6 +1,6 @@
 {
   "name": "exactamente-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Read-only xmcp MCP server for Exactamente public academic data",
   "license": "MIT",
   "engines": {
